@@ -1,6 +1,7 @@
 # Muse 邀请码互助池（非官方）
 
 免费领码，免费提交。https://invite-pool.pages.dev/
+刚注册 Muse？先看 48 小时兑换指南：https://invite-pool.pages.dev/guide.html?utm_source=github&utm_medium=readme&utm_campaign=guide
 
 ## 这是什么
 
@@ -30,6 +31,7 @@ Muse 的邀请码要在加入后 48 小时内兑换，过了窗口填了也白�
 # Muse Invite Code Pool (Unofficial)
 
 Free to take a code. Free to submit yours. https://invite-pool.pages.dev/
+New to Muse? Read the 48-hour redemption guide first: https://invite-pool.pages.dev/guide.html?utm_source=github&utm_medium=readme&utm_campaign=guide
 
 ## What is this
 
