@@ -1,3 +1,13 @@
+# Muse 邀请码池子
+
+免费领 Muse 邀请码：https://invite-pool.pages.dev/?from=github
+
+新人指南：https://invite-pool.pages.dev/guide?from=github
+
+池内码由用户自愿提交，请在 48 小时内兑换，复制即用。码主可付 ¥1.5 置顶 7 天（只卖展示位，不保证被填）。站长自己的码也在池中。
+
+---
+
 # Muse 邀请码互助池（非官方）
 
 免费领码，免费提交。https://invite-pool.pages.dev/
