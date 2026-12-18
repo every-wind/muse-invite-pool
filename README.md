@@ -20,7 +20,7 @@ Muse 的邀请码要在加入后 48 小时内兑换，过了窗口填了也白�
 
 - 领码：打开站点，复制一个码，去兑换。免费。
 - 交码：把你的码提交上墙。免费。
-- 置顶：¥3 固定展示 7 天。只卖位置，不保证被填几次，介意别拍。
+- 置顶：¥1.5 固定展示 7 天。只卖位置，不保证被填几次，介意别拍。
 
 假码被 3 个人举报自动下架。剩余次数是提交者自报的，仅供参考。
 
@@ -51,7 +51,7 @@ This pool puts both sides in one place.
 
 - Take a code: copy one from the site and redeem it. Free.
 - Submit yours: put your code on the wall. Free.
-- Pin it: ¥3 for 7 days at the top. You're buying placement, not results. No guarantee anyone redeems it.
+- Pin it: ¥1.5 for 7 days at the top. You're buying placement, not results. No guarantee anyone redeems it.
 
 Fake codes get removed after 3 reports. Remaining uses are self-reported.
 
